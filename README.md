@@ -78,7 +78,7 @@ The included sample data is synthetic and intended for practice. Replace or exte
 ![EvalForge Evaluation](screenshots/evaluation.png)
 
 ### 2. Analytics Dashboard
-![EvalForge Analytics](screenshots/analytics.png)
+![EvalForge Analytics](screenshots/analytic.png)
 
 ### 3. Dataset & Guidelines
 ![EvalForge Dataset](screenshots/dataset.png)
