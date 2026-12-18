@@ -1,4 +1,4 @@
-# EvalForge — Human-in-the-Loop LLM Evaluation Framework
+# EvalForge - Human-in-the-Loop LLM Evaluation Framework
 
 EvalForge is a portfolio-ready project for evaluating LLM-generated responses using structured human review. It supports:
 - Rubric-based scoring for factual accuracy, relevance, completeness, grammar, and instruction following.
@@ -71,6 +71,17 @@ The CSV import expects these columns:
 - `category`
 
 The included sample data is synthetic and intended for practice. Replace or extend it with properly licensed data and document its source.
+
+## 📸 Project Screenshots
+
+### 1. Evaluation Dashboard
+![EvalForge Evaluation](screenshots/evaluation.png)
+
+### 2. Analytics Dashboard
+![EvalForge Analytics](screenshots/analytics.png)
+
+### 3. Dataset & Guidelines
+![EvalForge Dataset](screenshots/dataset.png)
 
 ## Metrics
 
