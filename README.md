@@ -70,8 +70,7 @@ The CSV import expects these columns:
 - `model_response`
 - `category`
 
-The included sample data is synthetic and intended for practice. Replace or extend it with properly licensed data and document its source.
-
+The included sample data is synthetic and intended for practice.
 ## 📸 Project Screenshots
 
 ### 1. Evaluation Dashboard
@@ -92,21 +91,3 @@ The included sample data is synthetic and intended for practice. Replace or exte
 
 A high score is not automatically a high-quality model. Reviewers should consider task-specific risk, evidence, and annotation guidelines.
 
-## Responsible use and portfolio evidence
-
-Before publishing:
-- Add your own screenshots.
-- Run the tests.
-- Annotate a meaningful sample set yourself.
-- Ask a second reviewer to independently label overlapping examples.
-- Report actual counts and measured metrics only.
-- Do not upload confidential, personal, or proprietary data.
-- Keep API keys out of source control if you later add model integrations.
-
-## Future extensions
-
-- Optional LLM response generation through a provider API.
-- Blind pairwise comparison.
-- Multi-reviewer adjudication queue.
-- Dataset versioning and audit logs.
-- JSONL export for downstream training workflows.
